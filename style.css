@@ -1,51 +1,44 @@
 body {
-    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-family: "Times New Roman", Times, serif;
     margin: 0;
-    background-color: #f0f4f8;
+    background-color: #f4f4f4;
 }
 
 header {
-    background: linear-gradient(135deg, #4a90e2, #0077ff);
-    color: white;
+    background-color: #333;
+    color: red;
     text-align: center;
-    padding: 25px;
-    letter-spacing: 1px;
+    padding: 20px;
 }
 
 nav {
-    background-color: #1f2933;
+    background-color: #555;
 }
 
 nav ul {
     display: flex;
     list-style: none;
-    padding: 12px;
+    padding: 10px;
     justify-content: center;
 }
 
 nav ul li {
-    margin: 0 18px;
+    margin: 0 15px;
 }
 
 nav ul li a {
-    color: #f0f4f8;
+    color: white;
     text-decoration: none;
-    font-weight: 500;
-}
-
-nav ul li a:hover {
-    color: #4a90e2;
 }
 
 .content {
     text-align: center;
     padding: 40px;
-    color: #333;
 }
 
 .features {
     display: flex;
     justify-content: center;
-    gap: 25px;
-    padding: 35px;
-}
+    gap: 20px;
+    padding: 30px;
+}                  change the colour and fonts of this code more beautiful
