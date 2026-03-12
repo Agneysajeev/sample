@@ -1,58 +1,51 @@
 body {
-    font-family: Arial;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
     margin: 0;
-    background-color: #f4f4f4;
+    background-color: #f0f4f8;
 }
 
 header {
-    background-color: #333;
+    background: linear-gradient(135deg, #4a90e2, #0077ff);
     color: white;
     text-align: center;
-    padding: 20px;
+    padding: 25px;
+    letter-spacing: 1px;
 }
 
 nav {
-    background-color: #555;
+    background-color: #1f2933;
 }
 
 nav ul {
     display: flex;
     list-style: none;
-    padding: 10px;
+    padding: 12px;
     justify-content: center;
 }
 
 nav ul li {
-    margin: 0 15px;
+    margin: 0 18px;
 }
 
 nav ul li a {
-    color: white;
+    color: #f0f4f8;
     text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #4a90e2;
 }
 
 .content {
     text-align: center;
-    padding: 30px;
+    padding: 40px;
+    color: #333;
 }
 
 .features {
     display: flex;
     justify-content: center;
-    gap: 20px;
-    padding: 30px;
-}
-
-.box {
-    background: white;
-    padding: 20px;
-    width: 200px;
-    border: 1px solid #ddd;
-}
-
-footer {
-    text-align: center;
-    background: #333;
-    color: white;
-    padding: 10px;
+    gap: 25px;
+    padding: 35px;
 }
